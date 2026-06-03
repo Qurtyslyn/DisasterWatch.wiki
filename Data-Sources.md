@@ -1,4 +1,4 @@
-The Data sources on Disaster Watch are come from various national and scientific bodies. Attribution for individual data sources can be found below.
+The Data sources on Disaster Watch come from various national and scientific bodies. Attribution for individual data sources can be found below.
 
 ## US Wildfire Boundaries
 Source: US National Interagency Fire Service
